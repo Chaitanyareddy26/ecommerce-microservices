@@ -1,0 +1,14 @@
+# Node
+node_modules/
+dist/
+.vite/
+# Java/Maven
+**/target/
+.mvn/wrapper/maven-wrapper.jar
+# IDE
+.vscode/
+.idea/
+*.iml
+# OS
+.DS_Store
+Thumbs.db
